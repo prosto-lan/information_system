@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumen — дизайнерские светильники для уютного пространства.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./flexbox.css">
+    <title>Lumen — свет, который меняет пространство</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container header_container">
+            <a class="header_title" href="./img/logo.png">Lumen.</a>
+            <nav class="header_mainmenu">
+                <ul>
+                    <li><a class="mainmenu_link" href="#about">О нас</a></li>
+                    <li><a class="mainmenu_link" href="#catalog">Каталог</a></li>
+                    <li><a class="mainmenu_link" href="#feedback">Обратная связь</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="top">
+        <section class="section banner">
+            <div class="container banner_container">
+                <div class="banner_content">
+                    <p class="eyebrow">Свет с характером</p>
+                    <h1>LUMEN<br>SHAPE</h1>
+                    <p class="banner_subtitle">
+                        Дизайнерские светильники, которые создают настроение
+                    </p>
+                    <a class="button" href="#catalog">КАТАЛОГ</a>
+                </div>
+                <div class="banner_visual">
+                    <img src="./img/lumen.jpg" alt="Оранжевая настольная лампа Lumen">
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container">
+                <h2 class="section_title">О нас</h2>
+                <div class="about_intro">
+                    <div class="about_photo">
+                        <img src="./img/mushrooms_1.jpg" alt="Коллекция дизайнерских светильников">
+                    </div>
+                    <p class="about_text">
+                        Мы создаём современные светильники, объединяя стильный дизайн, качество и функциональность. Каждая модель помогает раскрыть пространство и добавить ему индивидуальности. Наш свет — это не просто освещение, а часть атмосферы вашего дома.
+                    </p>
+                </div>
+                <div class="about_stats">
+                    <article class="stat">
+                        <strong>10 лет</strong>
+                        <span>на рынке освещения</span>
+                    </article>
+
+                    <article class="stat">
+                        <strong>24</strong>
+                        <span>месяца гарантии</span>
+                    </article>
+
+                    <article class="stat">
+                        <strong>100+</strong>
+                        <span>уникальных моделей</span>
+                    </article>
+
+                    <article class="stat">
+                        <strong>98%</strong>
+                        <span>довольных покупателей</span>
+                    </article>
+
+                    <article class="stat">
+                        <strong>5000+</strong>
+                        <span>проданных ламп</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section catalog-section" id="catalog">
+            <div class="container">
+                <h2 class="section_title">Каталог</h2>
+                <div class="catalog">
+                    <div class="catalog_wrapper">
+                        <div class="catalog_container">
+
+                            <article class="catalog_card">
+                                <img class="card_img" src="./img/lantern_2.png" alt="Синяя настольная лампа">
+                                <button class="card_btn-add" type="button">+</button>
+                                <h3 class="card_title">
+                                    Where Shadows<br>Learn to Dance
+                                </h3>
+                                <p class="card_price">2000 ₽</p>
+                                <a class="card_btn" href="#feedback">СВЯЗАТЬСЯ</a>
+                            </article>
+
+                            <article class="catalog_card">
+                                <img class="card_img" src="./img/gut_lantern.png" alt="Красная дизайнерская лампа">
+                                <button class="card_btn-add" type="button">+</button>
+                                <h3 class="card_title">
+                                    The Long Echo<br>of Evening
+                                </h3>
+                                <p class="card_price">2000 ₽</p>
+                                <a class="card_btn" href="#feedback">СВЯЗАТЬСЯ</a>
+                            </article>
+
+                            <article class="catalog_card">
+                                <img class="card_img" src="./img/lantern_1.png" alt="Подвесная люстра">
+                                <button class="card_btn-add" type="button">+</button>
+                                <h3 class="card_title">Still</h3>
+                                <p class="card_price">2000 ₽</p>
+                                <a class="card_btn" href="#feedback">СВЯЗАТЬСЯ</a>
+                            </article>
+
+                            <article class="catalog_card">
+                                <img class="card_img" src="./img/sheep.png" alt="Розовая декоративная лампа">
+                                <button class="card_btn-add" type="button">+</button>
+                                <h3 class="card_title">Dusk</h3>
+                                <p class="card_price">2000 ₽</p>
+                                <a class="card_btn" href="#feedback">СВЯЗАТЬСЯ</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="catalog_button">
+                        <button class="catalog_btn" type="button">
+                            <svg width="14" height="27" viewBox="0 0 14 27">
+                                <path d="M12 2 2 13.5 12 25"
+                                    fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <button class="catalog_btn" type="button">
+                            <svg width="14" height="27" viewBox="0 0 14 27">
+                                <path d="m2 2 10 11.5L2 25"
+                                    fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section feedback" id="feedback">
+            <div class="container">
+                <div class="feedback_intro">
+                    <h2 class="section_title feedback_title">
+                        ОСТАЛИСЬ<br>ВОПРОСЫ?
+                    </h2>
+                    <img src="./img/mushrooms_2.png" alt="Разноцветные дизайнерские светильники">
+                </div>
+                <div class="feedback_main">
+                    <form class="feedback_form" action="#" method="post">
+                        <div class="form_item">
+                            <input class="form_elem form_input"
+                                type="text" name="name"
+                                placeholder="имя" required>
+                        </div>
+                        <div class="form_item">
+                            <input class="form_elem form_input"
+                                type="tel" name="phone"
+                                placeholder="телефон" required>
+                        </div>
+                        <div class="form_item">
+                            <input class="form_elem form_input"
+                                type="email" name="email"
+                                placeholder="email" required>
+                        </div>
+                        <div class="form_item">
+                            <textarea class="form_elem form_textarea"
+                                name="message"
+                                placeholder="напишите ваш вопрос"
+                                required></textarea>
+                        </div>
+                        <button class="form_submit" type="submit">
+                            ОТПРАВИТЬ
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <section class="section contacts">
+            <div class="container contacts_container">
+                <div class="contacts_about">
+                    <a class="header_title footer_logo" href="#top">Lumen.</a>
+                    <p>
+                        Создаём свет с помощью современных технологий.
+                        Делаем пространство комфортным, наполняем его теплом,
+                        стилем и уютом. Выбирайте свой свет вместе с Lumen.
+                    </p>
+                </div>
+                <div class="contacts_details">
+                    <a href="tel:+78005553535">+7 (800) 555-35-35</a>
+                    <a href="mailto:hello@lumen.ru">hello@lumen.ru</a>
+                    <p>г. Москва, ул. Светлая, 15</p>
+                    <p>Пн–Пт: 9:00–18:00</p>
+                </div>
+            </div>
+        </section>
+        <section class="section copyright">
+            <div class="container copyright_container">
+                <span> Lumen. 2026</span>
+                <a href="#top">НАВЕРХ ↑</a>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>
+
+

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>SVG Анимация - Задание 5</title>
+</head>
+<body>
+    <p class="description">Нажми на кнопку «Лети», чтобы шарик взлетел вверх.</p>
+    <div class="ball-area">
+        <svg class="ball-scene" viewBox="0 0 300 300" role="img" aria-label="Шарик на фоне неба">
+            <rect width="300" height="300" fill="#dff2ff" />
+            <rect y="250" width="300" height="50" fill="#8bcf78" />
+            <circle class="ball" cx="150" cy="215" r="28" fill="#ed3d55" />
+            <path d="M150 243 L150 250" stroke="#333" stroke-width="2" />
+        </svg>
+        <button class="fly-button" type="button">Лети</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
